@@ -1,3 +1,11 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "id": "catb",
+      "name": "Catb",
+      "version": "1.0",
+      "description": "Catb Android Application",
+      "apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/v1.0/Catb.apk"
+    }
+  ]
 }
