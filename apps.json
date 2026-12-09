@@ -1,4 +1,3 @@
-
 {
   "apps": [
     {
@@ -8,6 +7,14 @@
       "version": "1.3",
       "description": "Catb Android Application",
       "apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/v1.0/Catb.apk"
+    },
+    {
+      "id": "TP BVS",
+      "name": "TP BVS",
+      "packageName": "com.aksa.prepaid",
+      "version": "1.0",
+      "description": "Aksa Prepaid Android Application",
+      "apkUrl": "https://www.mediafire.com/file/9pt56jg7foe081i/867332034702091.apk/file"
     }
   ]
 }
