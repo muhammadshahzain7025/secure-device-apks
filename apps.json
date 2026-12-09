@@ -19,8 +19,8 @@
     {
       "id": "TP FS",
       "name": "TP FS",
-      "packageName": "com.aksa.prepaidfs",
-      "version": "6.44",
+      "packageName": "com.aksa.catb.wrapper",
+      "version": "1.5",
       "description": "Aksa Prepaid fs Android Application",
       "apkUrl": "https://www.mediafire.com/file/zwmix8w3vi0a8ht/TP_BVS_FS_6.51.apk/file"
     }
