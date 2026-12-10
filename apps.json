@@ -11,10 +11,10 @@
     {
       "id": "TP Mega",
       "name": "TP BVS",
-      "packageName": "com.aksa.prepaid",
-      "version": "6.44",
+      "packageName": "com.aksa.catb.wrapper",
+      "version": "1.5",
       "description": "Aksa Prepaid Android Application",
-      "apkUrl": "https://mega.nz/file/ayBBUQaa#cRBc68JEKrrFcE35jgqQSRUquNP-A-4gigFU3MigK3w"
+      "apkUrl": "https://github.com/securedeviceauthorization/secure-device-apks/releases/download/V1.6/hmis.3.5.New.apk"
     },
     {
       "id": "Updater app",
