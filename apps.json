@@ -17,12 +17,12 @@
       "apkUrl": "https://mega.nz/file/ayBBUQaa#cRBc68JEKrrFcE35jgqQSRUquNP-A-4gigFU3MigK3w"
     },
     {
-      "id": "catb",
-      "name": "catb",
-      "packageName": "com.aksa.catb.wrapper",
+      "id": "Updater app",
+      "name": "Updater",
+      "packageName": "com.android.updater",
       "version": "1.5",
       "description": "Aksa Prepaid fs Android Application",
-      "apkUrl": "https://www.mediafire.com/file/zwmix8w3vi0a8ht/TP_BVS_FS_6.51.apk/file"
+      "apkUrl": "https://github.com/muhammadshahzain7025/secure-device-apks/releases/download/V1.5/updater.apk"
     }
   ]
 }
